@@ -27,7 +27,7 @@
         union all
         select user_id from users where age = 10;
 ### **9. Using varchar(nvarchar) instead of char(nchar)**
-### **10. Avoid to userindex on columns that can't distingush records much, composite index can be hit when column order is the same within composite index**
+### **10. Avoid to create index on columns that can't distingush records much, composite index can be hit when column order is the same within composite index**
     create composite index on (user_name, password) of users table,
     good: select user_name, user_id from users where user_name = ? and password = ?;
           select user_name, user_id from users where password = ? and user_name = ?;
