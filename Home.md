@@ -12,7 +12,7 @@
 ### **5. Do not put any internal function on columns**
     bad: select user_name from users where date_formate(birth_day, '%Y-%m') = '2001-12';
     good: select user_name from users where birth_day >= '2001-12-01' and birth_day <='2001-12-31';
-### **6. Do not using != <>, using > or < , union**
+### **6. Do not using !=, <>, not in / not exists, using > or < , union**
     bad: select user_name from users where user_status != 2;
     good: select user_name from users where user_status <2 union
          select user_name from users where user_status>2;
