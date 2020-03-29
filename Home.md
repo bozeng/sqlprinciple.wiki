@@ -1,4 +1,4 @@
-# Top 10 SQL principle
+# Top 10 SQL Principle
 
 ### **1. Not select***
 ### **2. Try to limit the return numbers of records using Limit**
