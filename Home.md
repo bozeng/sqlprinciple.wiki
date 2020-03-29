@@ -16,7 +16,7 @@
     bad: select user_name from users where user_status != 2;
     good: select user_name from users where user_status <2 union
          select user_name from users where user_status>2;
-### **7. Try to not use distinct, especially on distinct***
+### **7. Try to not use distinct, especially distinct***
     bad: select distinct * from users;
     good: select distinct user_name from users;
 ### **8. Do not using union all, using union instead**
