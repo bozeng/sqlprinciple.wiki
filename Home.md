@@ -19,7 +19,7 @@
 ### **7. Try to not use distinct, especially distinct***
     bad: select distinct * from users;
     good: select distinct user_name from users;
-### **8. Do not using union all, using union instead**
+### **8. Do not use union all, using union instead**
     bad: select user_id from users where user_id = 1 
         union 
         select user_id from users where age = 10;
@@ -27,7 +27,7 @@
         union all
         select user_id from users where age = 10;
 ### **9. Using varchar(nvarchar) instead of char(nchar)**
-### **10. Avoid to using index on columns that can't distingush records, composite index can be hit when column order is the same within composite index**
+### **10. Avoid to userindex on columns that can't distingush records much, composite index can be hit when column order is the same within composite index**
     create composite index on (user_name, password) of users table,
     good: select user_name, user_id from users where user_name = ? and password = ?;
           select user_name, user_id from users where password = ? and user_name = ?;
